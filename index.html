@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Nilai Akhir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Kalkulator Nilai Akhir</h2>
+        <p class="subtitle">Menggunakan Logika Informatika - Komposisi Fungsi</p>
+
+        <div class="card">
+            <label>Kehadiran (x / total pertemuan)</label>
+            <input type="number" id="hadir" placeholder="Jumlah hadir">
+            <input type="number" id="pertemuan" placeholder="Total pertemuan">
+
+            <label>Nilai UTS</label>
+            <input type="number" id="uts" placeholder="Nilai UTS">
+
+            <label>Nilai UAS</label>
+            <input type="number" id="uas" placeholder="Nilai UAS">
+
+            <button onclick="hitung()">Hitung Nilai Akhir</button>
+        </div>
+
+        <div id="hasil" class="hasil hidden">
+            <h3>Hasil Perhitungan</h3>
+            <p id="nilaiHadir"></p>
+            <p id="nilaiRata"></p>
+            <p id="nilaiAkhir"></p>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
